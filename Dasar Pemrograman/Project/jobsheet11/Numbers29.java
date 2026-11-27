@@ -9,4 +9,14 @@ public class Numbers29{
       for (int i =0;i<mynumbers.length;i++){
         System.out.println(Arrays.toString(mynumbers[i]));
       }
+      //soal5
+      for (int i = 0; i < mynumbers.length; i++) {
+    System.out.println("Panjang baris ke-" + (i + 1) + ": " + mynumbers[i].length);}
+
+    //diskusi
+    int[][] salinan = new int[mynumbers.length][];
+
+    for (int i = 0; i < mynumbers.length; i++) {
+    salinan[i] = mynumbers[i].clone();
+}
     }}
