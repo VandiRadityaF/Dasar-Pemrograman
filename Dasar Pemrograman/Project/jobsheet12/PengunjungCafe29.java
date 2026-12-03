@@ -5,7 +5,6 @@ public class PengunjungCafe29 {
             System.out.println("-" + namaPengunjung[i]);
         }
     }
-
     public static void main(String[] args) {
         daftarPengunjung("Ali", "Budi", "Citra");
         daftarPengunjung("Andi");

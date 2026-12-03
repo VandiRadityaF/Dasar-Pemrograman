@@ -1,4 +1,3 @@
-import java.util.Scanner;
 public class hitungTotalHarga29{
     public static void menu(String namaPelangan, boolean isMember){
         System.out.println("Selamat datang,"+namaPelangan);
@@ -20,19 +19,4 @@ public class hitungTotalHarga29{
 
         int hargaTotal = hargaItems[pilihanMenu - 1] * banyakItem;
         return hargaTotal;   
-    }
-    public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        menu("Andi", true);
-
-        System.out.print("\nMasukkan nomor menu yang ingin Anda pesan: ");
-        int pilihanMenu = sc.nextInt();
-        System.out.print("Masukkan jumlah item yang ingin dipesan: ");
-        int banyakItem = sc.nextInt();
-
-        int totalBayar = hitungTotalHarga(pilihanMenu, banyakItem);
-
-        System.out.println("Total harga untuk pesanan Anda: Rp" + totalBayar);
-        
-        sc.close();
-}}
+    }}
