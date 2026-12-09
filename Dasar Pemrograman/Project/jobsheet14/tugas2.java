@@ -6,7 +6,7 @@ public class tugas2 {
         }
         double hargaBaru = harga * 0.9;
         int tahapKe = totalTahap - sisaTahap + 1;
-        System.out.printf("Harga setelah diskon tahap %d: Rp%.2f%n", tahapKe, hargaBaru);
+        System.out.printf("Harga setelah diskon tahap rp", tahapKe, hargaBaru);
         return hitungDiskon(hargaBaru, sisaTahap - 1, totalTahap);
     }
     public static void main(String[] args) {
